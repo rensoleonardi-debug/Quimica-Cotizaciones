@@ -1,0 +1,6 @@
+{
+  "name": "Printing Press Manager — GráficaPress ERP",
+  "description": "Sistema integral ERP de gestión, cotización híbrida, imposición visual, producción Kanban, POS y cuentas corrientes para imprentas y talleres gráficos con estética Windows 11 Fluent Design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

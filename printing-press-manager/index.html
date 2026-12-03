@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Printing Press Manager — GráficaPress ERP</title>
+  </head>
+  <body class="bg-[#F3F3F3] text-[#1A1A1A] dark:bg-[#202020] dark:text-[#F5F5F5] antialiased selection:bg-[#0067C0]/20">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+    <!-- GH_PAGES_FALLBACK_START -->
+    <script>
+      (function () {
+        setTimeout(function () {
+          var root = document.getElementById('root');
+          if (root && root.childElementCount === 0 && window.location.protocol !== 'file:') {
+            var base = window.location.pathname.endsWith('/') ? window.location.pathname : window.location.pathname.replace(/[^/]*$/, '');
+            if (!base.endsWith('/docs/')) {
+              window.location.replace(base + 'docs/' + window.location.search);
+            }
+          }
+        }, 500);
+      })();
+    </script>
+    <!-- GH_PAGES_FALLBACK_END -->
+  </body>
+</html>
